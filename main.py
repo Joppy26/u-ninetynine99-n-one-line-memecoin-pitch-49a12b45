@@ -7,7 +7,7 @@ The entry is a fixed string: no randomness, no time, no environment input.
 
 import os
 
-ENTRY = "EXCISE ($EX): a 10% tax on every trade, wired straight to your ex, because closure should be itemized."
+ENTRY = "EXCISE ($EX): a 10% tax on every trade, wired straight to your ex, because closure deserves a line item."
 
 OUTPUT_PATH = "/output/entry.txt"
 
